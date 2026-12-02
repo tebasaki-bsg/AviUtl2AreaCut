@@ -1,0 +1,4 @@
+source/build/
+source/test_core
+source/test_host
+*.pgm
